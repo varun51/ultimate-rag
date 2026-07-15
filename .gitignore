@@ -1,0 +1,18 @@
+# Secrets / environment
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+
+# Vector store artifacts
+faiss_index/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Model / HF caches
+.cache/
